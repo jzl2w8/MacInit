@@ -9,6 +9,7 @@ APPS=(
   microsoft-office
   google-chrome
   microsoft-edge
+  onedrive-cli
   visual-studio-code
   drawio
   chatgpt
